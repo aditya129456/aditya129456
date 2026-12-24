@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="kt-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E44857" />
+      <stop offset="50%" stop-color="#C711E1" />
+      <stop offset="100%" stop-color="#7F52FF" />
+    </linearGradient>
+    <linearGradient id="flow-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="flow-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <!-- Kotlin mark -->
+  <path d="M196 196H44V44H196L120 120L196 196Z" fill="url(#kt-grad)" opacity="0.28" />
+  <path d="M136 136H40V40H136L88 88L136 136Z" fill="url(#kt-grad)" />
+  <!-- Reactive Coroutines / Flow waves with dark cutout halos -->
+  <path d="M48 164 C 86 124, 134 204, 198 134" fill="none" stroke="#242938" stroke-width="30" stroke-linecap="round" />
+  <path d="M48 164 C 86 124, 134 204, 198 134" fill="none" stroke="url(#flow-1)" stroke-width="18" stroke-linecap="round" />
+  <path d="M170 132 L202 130 L198 162" fill="none" stroke="#22D3EE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74 208 C 110 174, 152 224, 212 178" fill="none" stroke="url(#flow-2)" stroke-width="15" stroke-linecap="round" />
+  <circle cx="212" cy="178" r="10" fill="#67E8F9" />
+</svg>

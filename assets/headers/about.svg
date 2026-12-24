@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="01 // About">
+  <defs>
+    <linearGradient id="hdr01-pill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="hdr01-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="hdr01-text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+    <linearGradient id="hdr01-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.7" />
+      <stop offset="45%" stop-color="#2563eb" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="hdr01-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+    <filter id="hdr01-glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="hdr01-rule-clip">
+      <rect x="218" y="25.5" width="838" height="3" rx="1.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Glowing Status Node -->
+  <circle cx="16" cy="27" r="9.5" fill="#7c3aed" opacity="0.22">
+    <animate attributeName="r" values="7.5;11;7.5" dur="3.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.32;0.1;0.32" dur="3.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="16" cy="27" r="4.2" fill="#a78bfa" filter="url(#hdr01-glow)">
+    <animate attributeName="opacity" values="1;0.65;1" dur="3.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Monospace Index Pill -->
+  <rect x="36" y="13" width="38" height="28" rx="7" fill="url(#hdr01-pill)" stroke="url(#hdr01-border)" stroke-width="1.2" />
+  <text x="55" y="31.5" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#c4b5fd" text-anchor="middle">01</text>
+
+  <!-- Slash Separator & Title -->
+  <text x="86" y="32.5" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="15" font-weight="600" fill="#475569">//</text>
+  <text x="114" y="33.5" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="18.5" font-weight="800" letter-spacing="1.8" fill="url(#hdr01-text)">ABOUT</text>
+
+  <!-- Hairline Rule with Subtle Shimmer Sweep -->
+  <rect x="218" y="26.25" width="838" height="1.5" rx="0.75" fill="url(#hdr01-rule)" />
+  <g clip-path="url(#hdr01-rule-clip)">
+    <rect x="-180" y="25.5" width="180" height="3" fill="url(#hdr01-shimmer)">
+      <animate attributeName="x" values="38;1080" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Right Metadata Tag & Terminal Node -->
+  <text x="1172" y="31" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#64748b" text-anchor="end">PROFILE.YML</text>
+  <polygon points="1188,22.5 1192.5,27 1188,31.5 1183.5,27" fill="#a78bfa" opacity="0.85" filter="url(#hdr01-glow)" />
+
+  <!-- Subtle Grounding Accent -->
+  <rect x="36" y="48" width="182" height="1" fill="#a78bfa" opacity="0.22" />
+</svg>

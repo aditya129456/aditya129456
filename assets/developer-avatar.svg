@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 56 304 250" width="304" height="250" role="img" aria-label="Animated Hooded Panda Developer Coding on Laptop">
+  <defs>
+    <clipPath id="dev-desk-clip">
+      <rect x="56" y="56" width="304" height="237" />
+    </clipPath>
+
+    <clipPath id="dev-lens-l">
+      <rect x="170" y="128" width="31" height="21" rx="6.5" />
+    </clipPath>
+    <clipPath id="dev-lens-r">
+      <rect x="215" y="128" width="31" height="21" rx="6.5" />
+    </clipPath>
+
+    <!-- Hoodie & Panda Gradients -->
+    <linearGradient id="dev-hood" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="55%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="dev-hood-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="52%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    <linearGradient id="dev-shoulders" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="48%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="dev-sleeve" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e266d" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="panda-ear-rim-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="panda-ear-rim-r" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+
+    <linearGradient id="panda-dark-fur" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#252849" />
+      <stop offset="50%" stop-color="#14182d" />
+      <stop offset="100%" stop-color="#090e1a" />
+    </linearGradient>
+
+    <radialGradient id="panda-head-fur" cx="50%" cy="38%" r="62%" fx="50%" fy="30%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="62%" stop-color="#eef3f9" />
+      <stop offset="86%" stop-color="#d8e6f4" />
+      <stop offset="100%" stop-color="#b8e1f2" />
+    </radialGradient>
+
+    <linearGradient id="panda-patch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222546" />
+      <stop offset="55%" stop-color="#11162a" />
+      <stop offset="100%" stop-color="#090d18" />
+    </linearGradient>
+
+    <linearGradient id="dev-lens-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0b2239" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="dev-laptop" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090f1d" />
+    </linearGradient>
+
+    <linearGradient id="dev-desk-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.1" />
+      <stop offset="18%" stop-color="#a78bfa" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="82%" stop-color="#60a5fa" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="dev-cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="dev-cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="dev-cube-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0e7490" stop-opacity="0.6" />
+    </linearGradient>
+
+    <filter id="dev-glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="dev-soft-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="1.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="screen-spill" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+
+  <!-- Subtle Laptop Screen Ambient Spill -->
+  <ellipse cx="208" cy="190" rx="68" ry="8" fill="#22d3ee" opacity="0.22" filter="url(#screen-spill)">
+    <animate attributeName="opacity" values="0.16;0.28;0.18;0.26;0.16" dur="2.8s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Back Shoulders & Hoodie Body -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 1.8; 0 0" dur="3.4s" repeatCount="indefinite" />
+
+    <!-- Shoulders -->
+    <path d="M 118 262 C 122 206, 144 176, 182 170 L 234 170 C 272 176, 294 206, 298 262 Z"
+      fill="url(#dev-shoulders)" stroke="url(#dev-hood-rim)" stroke-width="2.4" stroke-linejoin="round" />
+
+    <!-- Collar Fold & Hoodie Strings -->
+    <path d="M 184 170 C 194 185, 222 185, 232 170" fill="none" stroke="#070b14" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 192 180 V 196" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 224 180 V 196" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+
+    <!-- Left & Right Typing Sleeves / Elbows (bouncing subtly, grounded on desk line) -->
+    <g clip-path="url(#dev-desk-clip)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3.5; 0 0; 0 -2; 0 0" keyTimes="0;0.25;0.5;0.75;1" dur="1.15s" repeatCount="indefinite" />
+        <path d="M 122 214 L 96 270 C 93 282, 100 296, 118 296 L 134 296 L 134 246 Z"
+          fill="url(#dev-sleeve)" stroke="#a78bfa" stroke-width="2.2" stroke-linejoin="round" />
+        <path d="M 103 268 C 102 276, 106 284, 114 287" fill="none" stroke="#c4b5fd" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round" />
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -2; 0 0; 0 -3.5; 0 0; 0 -2" keyTimes="0;0.25;0.5;0.75;1" dur="1.05s" repeatCount="indefinite" />
+        <path d="M 294 214 L 320 270 C 323 282, 316 296, 298 296 L 282 296 L 282 246 Z"
+          fill="url(#dev-sleeve)" stroke="#22d3ee" stroke-width="2.2" stroke-linejoin="round" />
+        <path d="M 313 268 C 314 276, 310 284, 302 287" fill="none" stroke="#67e8f9" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Hood, Panda Ears, Face & Animated Glasses -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 2.6; 0 0" dur="3.4s" repeatCount="indefinite" />
+
+    <!-- Left Panda Ear Poking Out of Hood -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 176 100; -7 176 100; 0 176 100; -4 176 100; 0 176 100" keyTimes="0;0.05;0.1;0.14;1" dur="5.8s" repeatCount="indefinite" />
+      <g transform="translate(165, 84) rotate(-32)">
+        <ellipse cx="0" cy="0" rx="18" ry="16.5" fill="url(#panda-dark-fur)" stroke="url(#panda-ear-rim-l)" stroke-width="2.4" />
+        <ellipse cx="1" cy="2" rx="9" ry="7.8" fill="#070b14" stroke="#312e81" stroke-width="1" stroke-opacity="0.7" />
+        <path d="M -9 -8 C -3 -12, 5 -12, 10 -8" fill="none" stroke="#c4b5fd" stroke-width="1.5" stroke-opacity="0.5" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Right Panda Ear Poking Out of Hood -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 240 100; 7 240 100; 0 240 100; 0 240 100" keyTimes="0;0.05;0.1;1" dur="7.2s" begin="2.4s" repeatCount="indefinite" />
+      <g transform="translate(251, 84) rotate(32)">
+        <ellipse cx="0" cy="0" rx="18" ry="16.5" fill="url(#panda-dark-fur)" stroke="url(#panda-ear-rim-r)" stroke-width="2.4" />
+        <ellipse cx="-1" cy="2" rx="9" ry="7.8" fill="#070b14" stroke="#0e7490" stroke-width="1" stroke-opacity="0.65" />
+        <path d="M -10 -8 C -5 -12, 3 -12, 9 -8" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-opacity="0.5" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Outer Hood Dome -->
+    <path d="M 152 144 C 148 97, 174 72, 208 72 C 242 72, 268 97, 264 144 C 261 169, 240 184, 208 184 C 176 184, 155 169, 152 144 Z"
+      fill="url(#dev-hood)" stroke="url(#dev-hood-rim)" stroke-width="2.6" stroke-linejoin="round" />
+
+    <!-- Ear-opening trim stitch arcs on hood -->
+    <path d="M 159 95 C 166 86, 175 81, 184 79" fill="none" stroke="#070b14" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 257 95 C 250 86, 241 81, 232 79" fill="none" stroke="#070b14" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Top Hood Highlight Sheen -->
+    <path d="M 183 90 C 194 80, 210 78, 226 83" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-opacity="0.4" stroke-linecap="round" />
+
+    <!-- Inner Shadow Cavity -->
+    <path d="M 161 146 C 159 109, 177 92, 208 92 C 239 92, 257 109, 255 146 C 252 167, 232 178, 208 178 C 184 178, 164 167, 161 146 Z"
+      fill="#070b14" stroke="#312e81" stroke-width="1.4" />
+
+    <!-- Fluffy White Panda Face Nestled in Hood -->
+    <path d="M 208 100 C 234 100, 250 115, 251 134 C 256 146, 252 165, 235 172 C 226 176, 217 177, 208 177 C 199 177, 190 176, 181 172 C 164 165, 160 146, 165 134 C 166 115, 182 100, 208 100 Z"
+      fill="url(#panda-head-fur)" />
+
+    <!-- Soft Cyan Bounce Rim Along Chin -->
+    <path d="M 186 168 C 198 174, 218 174, 230 168" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-opacity="0.62" stroke-linecap="round" />
+
+    <!-- Subtle Cheek Blush -->
+    <ellipse cx="173" cy="157" rx="5.8" ry="3.2" fill="#ec4899" opacity="0.25" />
+    <ellipse cx="243" cy="157" rx="5.8" ry="3.2" fill="#a855f7" opacity="0.25" />
+
+    <!-- Iconic Slanted Dark Panda Eye Patches -->
+    <ellipse cx="185.5" cy="138.5" rx="17" ry="13.8" transform="rotate(-17 185.5 138.5)" fill="url(#panda-patch)" stroke="#312e81" stroke-width="0.85" stroke-opacity="0.55" />
+    <ellipse cx="230.5" cy="138.5" rx="17" ry="13.8" transform="rotate(17 230.5 138.5)" fill="url(#panda-patch)" stroke="#0e7490" stroke-width="0.85" stroke-opacity="0.55" />
+
+    <!-- Cute Glossy Panda Eyes (with code-reading scan + gentle blink) -->
+    <g>
+      <circle cx="185.5" cy="138.5" r="5.4" fill="#f1f5f9" />
+      <circle cx="230.5" cy="138.5" r="5.4" fill="#f1f5f9" />
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-1.2 0; 1.4 0; 1.4 0; -1.2 0; -1.2 0" keyTimes="0;0.38;0.55;0.88;1" dur="4.8s" repeatCount="indefinite" />
+        <circle cx="185.5" cy="138.5" r="3.6" fill="#0f172a" />
+        <circle cx="230.5" cy="138.5" r="3.6" fill="#0f172a" />
+        <circle cx="184" cy="137" r="1.55" fill="#ffffff" />
+        <circle cx="229" cy="137" r="1.55" fill="#ffffff" />
+        <circle cx="187" cy="139.9" r="0.8" fill="#67e8f9" />
+        <circle cx="232" cy="139.9" r="0.8" fill="#67e8f9" />
+      </g>
+      <!-- Natural Eyelid Blink Overlay -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.90;0.925;0.955;1" dur="5.4s" repeatCount="indefinite" />
+        <circle cx="185.5" cy="138.5" r="6" fill="#11162a" />
+        <circle cx="230.5" cy="138.5" r="6" fill="#11162a" />
+        <path d="M 180.2 139 Q 185.5 141.8 190.8 139" fill="none" stroke="#a78bfa" stroke-width="1.3" stroke-linecap="round" />
+        <path d="M 225.2 139 Q 230.5 141.8 235.8 139" fill="none" stroke="#67e8f9" stroke-width="1.3" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Sleek Semi-Transparent Glasses Lenses -->
+    <rect x="170" y="128" width="31" height="21" rx="6.5" fill="url(#dev-lens-bg)" />
+    <rect x="215" y="128" width="31" height="21" rx="6.5" fill="url(#dev-lens-bg)" />
+
+    <!-- Subtle Scrolling Code-Line Reflections Inside Glasses -->
+    <g clip-path="url(#dev-lens-l)" filter="url(#dev-soft-glow)">
+      <g opacity="0.46">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -18" dur="2.8s" repeatCount="indefinite" />
+        <line x1="173" y1="133" x2="179" y2="133" stroke="#22d3ee" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="193" y1="137" x2="199" y2="137" stroke="#a78bfa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="173" y1="145" x2="181" y2="145" stroke="#60a5fa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="190" y1="147" x2="198" y2="147" stroke="#22d3ee" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="173" y1="152" x2="184" y2="152" stroke="#a78bfa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="173" y1="157" x2="195" y2="157" stroke="#22d3ee" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+      <polygon points="171,128 179,128 172.5,149 170,149" fill="#e0f2fe" opacity="0.16" />
+    </g>
+
+    <g clip-path="url(#dev-lens-r)" filter="url(#dev-soft-glow)">
+      <g opacity="0.46">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -18" dur="2.8s" begin="0.3s" repeatCount="indefinite" />
+        <line x1="218" y1="133" x2="224" y2="133" stroke="#a78bfa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="237" y1="137" x2="244" y2="137" stroke="#22d3ee" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="218" y1="145" x2="225" y2="145" stroke="#60a5fa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="234" y1="147" x2="243" y2="147" stroke="#a78bfa" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="218" y1="152" x2="231" y2="152" stroke="#22d3ee" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="223" y1="157" x2="242" y2="157" stroke="#60a5fa" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+      <polygon points="216,128 224,128 217.5,149 215,149" fill="#e0f2fe" opacity="0.16" />
+    </g>
+
+    <!-- Glasses Frames & Bridge -->
+    <rect x="170" y="128" width="31" height="21" rx="6.5" fill="none" stroke="url(#dev-hood-rim)" stroke-width="2.4" />
+    <rect x="215" y="128" width="31" height="21" rx="6.5" fill="none" stroke="url(#dev-hood-rim)" stroke-width="2.4" />
+    <line x1="201" y1="138.5" x2="215" y2="138.5" stroke="#60a5fa" stroke-width="2.4" stroke-linecap="round" />
+    <line x1="170" y1="137.5" x2="164" y2="136.5" stroke="#a78bfa" stroke-width="2.1" stroke-linecap="round" />
+    <line x1="246" y1="137.5" x2="252" y2="136.5" stroke="#22d3ee" stroke-width="2.1" stroke-linecap="round" />
+
+    <!-- Cute Rounded Panda Nose & Smile -->
+    <path d="M 200.8 153.5 C 200.8 150, 215.2 150, 215.2 153.5 C 215.2 157.4, 210.7 160.2, 208 160.2 C 205.3 160.2, 200.8 157.4, 200.8 153.5 Z" fill="#0f172a" />
+    <ellipse cx="205.5" cy="152.4" rx="2.4" ry="1" fill="#e0f2fe" opacity="0.65" />
+    <path d="M 208 160.2 V 163 M 202.4 164 Q 205.3 167.5 208 163 Q 210.7 167.5 213.6 164"
+      fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Laptop Body -->
+  <g>
+    <rect x="128" y="191" width="160" height="101" rx="12" fill="url(#dev-laptop)" stroke="url(#dev-hood-rim)" stroke-width="2.6" />
+    <rect x="134" y="197" width="148" height="89" rx="8" fill="none" stroke="#334155" stroke-width="0.9" stroke-opacity="0.65" />
+    <rect x="176" y="286" width="64" height="5" rx="2.5" fill="#334155" />
+
+    <!-- Isometric Vector Cube Emblem (callback to hero.svg) -->
+    <g transform="translate(208, 241)">
+      <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#334155" stroke-width="1" opacity="0.9" />
+      <polygon points="0,-16 14,-8 0,0 -14,-8" fill="url(#dev-cube-top)" stroke="#67e8f9" stroke-width="1" />
+      <polygon points="-14,-8 0,0 0,16 -14,8" fill="url(#dev-cube-left)" stroke="#c4b5fd" stroke-width="1" />
+      <polygon points="14,-8 0,0 0,16 14,8" fill="url(#dev-cube-right)" stroke="#60a5fa" stroke-width="1" />
+      <circle cx="0" cy="0" r="2.6" fill="#e0f2fe" filter="url(#dev-glow)">
+        <animate attributeName="r" values="2.2;3.2;2.2" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+    </g>
+  </g>
+
+  <!-- Glowing Desk Horizon Line -->
+  <rect x="64" y="292" width="288" height="3" rx="1.5" fill="url(#dev-desk-line)" />
+</svg>

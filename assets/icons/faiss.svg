@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="faiss-text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+    <linearGradient id="faiss-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <!-- Vector similarity / k-NN cluster motif -->
+  <circle cx="128" cy="88" r="48" fill="none" stroke="#38BDF8" stroke-width="5" stroke-dasharray="10 8" opacity="0.55" />
+  <line x1="128" y1="88" x2="72" y2="54" stroke="#A78BFA" stroke-width="8" stroke-linecap="round" />
+  <line x1="128" y1="88" x2="188" y2="56" stroke="#22D3EE" stroke-width="8" stroke-linecap="round" />
+  <line x1="128" y1="88" x2="82" y2="124" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" />
+  <line x1="128" y1="88" x2="182" y2="122" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" />
+  <circle cx="72" cy="54" r="14" fill="#A78BFA" />
+  <circle cx="188" cy="56" r="14" fill="#22D3EE" />
+  <circle cx="82" cy="124" r="13" fill="#60A5FA" />
+  <circle cx="182" cy="122" r="13" fill="#38BDF8" />
+  <circle cx="128" cy="88" r="19" fill="#F8FAFC" stroke="#22D3EE" stroke-width="7" />
+  <!-- Crisp, high-contrast label legible at 48x48 -->
+  <text x="128" y="202" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="60" font-weight="900" letter-spacing="2" fill="url(#faiss-text)" text-anchor="middle">FAISS</text>
+  <rect x="64" y="216" width="128" height="8" rx="4" fill="url(#faiss-bar)" />
+</svg>

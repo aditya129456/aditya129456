@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Aditya Kumar - Software Engineer | IIIT Allahabad">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="1198" height="298" rx="18" />
+    </clipPath>
+
+    <!-- Base & Border Gradients -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1428" />
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#a5f3fc" />
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    <linearGradient id="shimmer-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="35%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="65%" stop-color="#e0f2fe" stop-opacity="1" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="cube-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.08" />
+    </linearGradient>
+
+    <!-- Aurora Blur Filters -->
+    <filter id="aurora-blur" filterUnits="userSpaceOnUse" x="-300" y="-280" width="1800" height="860">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+    <filter id="node-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Technical Grid Pattern -->
+    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.75" stroke-opacity="0.38" />
+      <circle cx="0" cy="0" r="1.2" fill="#64748b" fill-opacity="0.46" />
+    </pattern>
+
+    <!-- Radial Grid Fade Mask -->
+    <radialGradient id="grid-fade" cx="68%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="300" fill="url(#grid-fade)" />
+    </mask>
+
+    <!-- Subtle Diagonal Top Sheen -->
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Base Canvas -->
+    <rect width="1200" height="300" fill="url(#bg-base)" />
+
+    <!-- Animated Aurora Glow Orbs -->
+    <g filter="url(#aurora-blur)" opacity="0.62">
+      <ellipse cx="180" cy="50" rx="260" ry="130" fill="#7c3aed">
+        <animate attributeName="cx" values="180;250;150;180" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="50;90;35;50" dur="12s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="640" cy="240" rx="290" ry="110" fill="#2563eb" opacity="0.72">
+        <animate attributeName="cx" values="640;560;710;640" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.72;0.48;0.78;0.72" dur="10s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="1010" cy="110" rx="240" ry="135" fill="#06b6d4" opacity="0.78">
+        <animate attributeName="cx" values="1010;940;1060;1010" dur="13s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="110;155;85;110" dur="15s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    <!-- Subtle Technical Grid -->
+    <rect width="1200" height="300" fill="url(#tech-grid)" mask="url(#grid-mask)" />
+
+    <!-- Top Specular Sheen -->
+    <rect width="1200" height="90" fill="url(#top-sheen)" />
+
+    <!-- Ambient Left Circuit Trace Accent -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+      <path d="M 0 64 H 28 L 42 78 V 196 L 28 210 H 0" stroke="#7c3aed" stroke-width="1.2" stroke-opacity="0.45" />
+      <path d="M 0 64 H 28 L 42 78 V 196 L 28 210 H 0" stroke="#a78bfa" stroke-width="1.8" stroke-dasharray="32 280">
+        <animate attributeName="stroke-dashoffset" values="312;0" dur="6.5s" repeatCount="indefinite" />
+      </path>
+      <g filter="url(#node-glow)">
+        <circle r="2.2" fill="#e9d5ff">
+          <animateMotion dur="6.5s" repeatCount="indefinite" path="M 0 64 H 28 L 42 78 V 196 L 28 210 H 0" />
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="6.5s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+
+    <!-- Right-Side Animated Circuit + Vector Mesh Constellation -->
+    <g transform="translate(805, 20)">
+      <!-- Background Orbit Rings -->
+      <circle cx="195" cy="130" r="108" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 7" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0 195 130" to="360 195 130" dur="48s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="195" cy="130" r="78" fill="none" stroke="#22d3ee" stroke-width="0.9" stroke-opacity="0.28" stroke-dasharray="28 14 6 14">
+        <animateTransform attributeName="transform" type="rotate" from="360 195 130" to="0 195 130" dur="32s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Circuit Trace Lines Extending Into Grid -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M -90 54 H 24 L 62 92 H 126" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+        <path d="M -90 54 H 24 L 62 92 H 126" stroke="#a78bfa" stroke-width="2" stroke-dasharray="42 240">
+          <animate attributeName="stroke-dashoffset" values="282;0" dur="4.6s" repeatCount="indefinite" />
+        </path>
+
+        <path d="M -45 206 H 42 L 88 160 H 126" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+        <path d="M -45 206 H 42 L 88 160 H 126" stroke="#22d3ee" stroke-width="2" stroke-dasharray="38 240">
+          <animate attributeName="stroke-dashoffset" values="278;0" dur="5.4s" repeatCount="indefinite" />
+        </path>
+
+        <path d="M 264 96 H 316 L 352 60 H 410" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+        <path d="M 264 96 H 316 L 352 60 H 410" stroke="#22d3ee" stroke-width="2" stroke-dasharray="34 220">
+          <animate attributeName="stroke-dashoffset" values="0;254" dur="4.2s" repeatCount="indefinite" />
+        </path>
+
+        <path d="M 264 164 H 302 L 344 206 H 410" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+        <path d="M 264 164 H 302 L 344 206 H 410" stroke="#60a5fa" stroke-width="2" stroke-dasharray="36 220">
+          <animate attributeName="stroke-dashoffset" values="0;256" dur="5.8s" repeatCount="indefinite" />
+        </path>
+
+        <path d="M 195 22 V 62" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+        <path d="M 195 198 V 248" stroke="#475569" stroke-width="1.2" stroke-opacity="0.5" />
+      </g>
+
+      <!-- Traveling Data-Packet Dots Converging Into the Vector Cube Core -->
+      <g filter="url(#node-glow)">
+        <!-- Top-Left Violet Packet -->
+        <g>
+          <circle r="3.8" fill="#a78bfa" opacity="0.5">
+            <animate attributeName="r" values="2.8;4.6;2.8" dur="1.4s" repeatCount="indefinite" />
+          </circle>
+          <circle r="1.7" fill="#f5f3ff" />
+          <animateMotion dur="3.6s" begin="0s" repeatCount="indefinite" keyTimes="0;1" path="M -90 54 H 24 L 62 92 H 126 L 136 96 L 195 130" />
+          <animate attributeName="opacity" values="0;1;1;0.85;0" keyTimes="0;0.08;0.8;0.94;1" dur="3.6s" begin="0s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Bottom-Left Cyan Packet -->
+        <g>
+          <circle r="3.8" fill="#22d3ee" opacity="0.5">
+            <animate attributeName="r" values="2.8;4.5;2.8" dur="1.6s" repeatCount="indefinite" />
+          </circle>
+          <circle r="1.7" fill="#ecfeff" />
+          <animateMotion dur="4.2s" begin="1.1s" repeatCount="indefinite" path="M -45 206 H 42 L 88 160 H 126 L 136 164 L 195 130" />
+          <animate attributeName="opacity" values="0;1;1;0.85;0" keyTimes="0;0.08;0.8;0.94;1" dur="4.2s" begin="1.1s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Top-Right Cyan Packet -->
+        <g>
+          <circle r="3.6" fill="#22d3ee" opacity="0.52">
+            <animate attributeName="r" values="2.6;4.4;2.6" dur="1.3s" repeatCount="indefinite" />
+          </circle>
+          <circle r="1.6" fill="#ecfeff" />
+          <animateMotion dur="3.4s" begin="0.6s" repeatCount="indefinite" path="M 410 60 H 352 L 316 96 H 264 L 254 96 L 195 130" />
+          <animate attributeName="opacity" values="0;1;1;0.85;0" keyTimes="0;0.08;0.8;0.94;1" dur="3.4s" begin="0.6s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Bottom-Right Blue Packet -->
+        <g>
+          <circle r="3.6" fill="#60a5fa" opacity="0.52">
+            <animate attributeName="r" values="2.6;4.4;2.6" dur="1.5s" repeatCount="indefinite" />
+          </circle>
+          <circle r="1.6" fill="#eff6ff" />
+          <animateMotion dur="4.0s" begin="2.0s" repeatCount="indefinite" path="M 410 206 H 344 L 302 164 H 264 L 254 164 L 195 130" />
+          <animate attributeName="opacity" values="0;1;1;0.85;0" keyTimes="0;0.08;0.8;0.94;1" dur="4.0s" begin="2.0s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Secondary Staggered Top-Left & Top-Right Packets -->
+        <g>
+          <circle r="3.0" fill="#c4b5fd" opacity="0.45" />
+          <circle r="1.3" fill="#ffffff" />
+          <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M -90 54 H 24 L 62 92 H 126 L 136 96 L 195 130" />
+          <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.86;1" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+        </g>
+        <g>
+          <circle r="3.0" fill="#67e8f9" opacity="0.45" />
+          <circle r="1.3" fill="#ffffff" />
+          <animateMotion dur="3.4s" begin="2.3s" repeatCount="indefinite" path="M 410 60 H 352 L 316 96 H 264 L 254 96 L 195 130" />
+          <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.86;1" dur="3.4s" begin="2.3s" repeatCount="indefinite" />
+        </g>
+
+        <!-- Vertical Top & Bottom Packets -->
+        <g>
+          <circle r="3.0" fill="#c4b5fd" opacity="0.5" />
+          <circle r="1.4" fill="#f5f3ff" />
+          <animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite" path="M 195 22 V 62 L 195 130" />
+          <animate attributeName="opacity" values="0;1;0.9;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+        </g>
+        <g>
+          <circle r="3.0" fill="#67e8f9" opacity="0.5" />
+          <circle r="1.4" fill="#ecfeff" />
+          <animateMotion dur="2.9s" begin="1.5s" repeatCount="indefinite" path="M 195 248 V 198 L 195 130" />
+          <animate attributeName="opacity" values="0;1;0.9;0" keyTimes="0;0.15;0.85;1" dur="2.9s" begin="1.5s" repeatCount="indefinite" />
+        </g>
+      </g>
+
+      <!-- Floating Isometric Vector Cube -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -4; 0 5; 0 -4" dur="5.6s" repeatCount="indefinite" />
+        <!-- Top Face -->
+        <polygon points="195,62 254,96 195,130 136,96" fill="url(#cube-top)" stroke="#22d3ee" stroke-width="1.4" stroke-opacity="0.8" />
+        <!-- Left Face -->
+        <polygon points="136,96 195,130 195,198 136,164" fill="url(#cube-left)" stroke="#a78bfa" stroke-width="1.4" stroke-opacity="0.72" />
+        <!-- Right Face -->
+        <polygon points="254,96 195,130 195,198 254,164" fill="url(#cube-right)" stroke="#60a5fa" stroke-width="1.4" stroke-opacity="0.75" />
+        <!-- Inner Vector Axes -->
+        <line x1="195" y1="130" x2="195" y2="92" stroke="#e0f2fe" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 3" />
+        <line x1="195" y1="130" x2="228" y2="149" stroke="#e0f2fe" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 3" />
+        <line x1="195" y1="130" x2="162" y2="149" stroke="#e0f2fe" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 3" />
+        <!-- Glowing Core & Vertices -->
+        <g filter="url(#node-glow)">
+          <circle cx="195" cy="130" r="6" fill="#22d3ee">
+            <animate attributeName="r" values="5;7;5" dur="2.8s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="195" cy="62" r="3.6" fill="#a5f3fc" />
+          <circle cx="254" cy="96" r="3.6" fill="#22d3ee" />
+          <circle cx="136" cy="96" r="3.6" fill="#a78bfa" />
+          <circle cx="136" cy="164" r="3.6" fill="#818cf8" />
+          <circle cx="254" cy="164" r="3.6" fill="#60a5fa" />
+          <circle cx="195" cy="198" r="3.6" fill="#67e8f9" />
+        </g>
+      </g>
+
+      <!-- Outer Constellation Nodes -->
+      <g filter="url(#node-glow)">
+        <circle cx="24" cy="54" r="3" fill="#a78bfa">
+          <animate attributeName="opacity" values="0.4;1;0.4" dur="3.4s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="42" cy="206" r="3" fill="#22d3ee">
+          <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.8s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="352" cy="60" r="3.2" fill="#22d3ee">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="2.9s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="344" cy="206" r="3" fill="#60a5fa">
+          <animate attributeName="opacity" values="1;0.4;1" dur="4.1s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="195" cy="22" r="2.8" fill="#c4b5fd" />
+        <circle cx="195" cy="246" r="2.8" fill="#67e8f9" />
+      </g>
+    </g>
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(60, 0)">
+      <!-- Status Pill -->
+      <rect x="0" y="42" width="380" height="36" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+      <circle cx="20" cy="60" r="5" fill="#34d399" filter="url(#node-glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="36" y="65.5" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="15" font-weight="600" letter-spacing="0.85" fill="#93c5fd">IIIT ALLAHABAD • B.TECH 3RD YR</text>
+      <rect x="348" y="51.5" width="8" height="17" rx="1.8" fill="#22d3ee" filter="url(#node-glow)">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Hero Name -->
+      <text x="0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.6" fill="url(#name-grad)">Aditya Kumar</text>
+
+      <!-- Role & Focus Line -->
+      <text x="2" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="27" font-weight="700" fill="url(#accent-grad)">Software Engineer</text>
+      <text x="252" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="500" fill="#64748b">/</text>
+      <text x="272" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="21.5" font-weight="500" fill="#cbd5e1">Full-Stack  ·  Android  ·  AI / ML</text>
+
+      <!-- Minimal Tech Metadata Chips -->
+      <g transform="translate(0, 224)" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="500">
+        <rect x="0" y="0" width="102" height="32" rx="8" fill="#1e293b" fill-opacity="0.68" stroke="#334155" stroke-width="1" />
+        <text x="51" y="21" fill="#a78bfa" text-anchor="middle">Next.js</text>
+
+        <rect x="114" y="0" width="176" height="32" rx="8" fill="#1e293b" fill-opacity="0.68" stroke="#334155" stroke-width="1" />
+        <text x="202" y="21" fill="#60a5fa" text-anchor="middle">Jetpack Compose</text>
+
+        <rect x="302" y="0" width="176" height="32" rx="8" fill="#1e293b" fill-opacity="0.68" stroke="#334155" stroke-width="1" />
+        <text x="390" y="21" fill="#22d3ee" text-anchor="middle">PyTorch · FAISS</text>
+
+        <rect x="490" y="0" width="132" height="32" rx="8" fill="#1e293b" fill-opacity="0.68" stroke="#334155" stroke-width="1" />
+        <text x="556" y="21" fill="#67e8f9" text-anchor="middle">C++ · CUDA</text>
+      </g>
+    </g>
+
+    <!-- Animated Bottom Accent Shimmer Bar -->
+    <rect x="0" y="295" width="1200" height="5" fill="#1e293b" />
+    <rect x="0" y="295" width="1200" height="5" fill="url(#accent-grad)" opacity="0.55" />
+    <rect x="-420" y="295" width="420" height="5" fill="url(#shimmer-line)">
+      <animate attributeName="x" values="-420;1200" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Crisp Gradient Outer Border -->
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="url(#border-grad)" stroke-width="1.5" />
+</svg>

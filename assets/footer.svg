@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="Footer Banner - Let's build something remarkable">
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="1198" height="138" rx="16" />
+    </clipPath>
+
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1428" />
+    </linearGradient>
+
+    <linearGradient id="f-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+
+    <linearGradient id="f-text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#a5f3fc" />
+    </linearGradient>
+
+    <linearGradient id="f-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="f-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0" />
+      <stop offset="35%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="65%" stop-color="#e0f2fe" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="f-blur" filterUnits="userSpaceOnUse" x="-200" y="-120" width="1600" height="460">
+      <feGaussianBlur stdDeviation="48" />
+    </filter>
+    <filter id="f-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="f-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.7" stroke-opacity="0.34" />
+      <circle cx="0" cy="0" r="1.1" fill="#64748b" fill-opacity="0.4" />
+    </pattern>
+    <radialGradient id="f-grid-fade" cx="50%" cy="60%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </radialGradient>
+    <mask id="f-grid-mask">
+      <rect width="1200" height="140" fill="url(#f-grid-fade)" />
+    </mask>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect width="1200" height="140" fill="url(#f-bg)" />
+
+    <!-- Subtle Bottom Aurora Glow -->
+    <g filter="url(#f-blur)" opacity="0.6">
+      <ellipse cx="260" cy="138" rx="280" ry="74" fill="#7c3aed">
+        <animate attributeName="cx" values="260;350;220;260" dur="13s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="600" cy="146" rx="260" ry="68" fill="#2563eb" opacity="0.7" />
+      <ellipse cx="940" cy="138" rx="280" ry="74" fill="#06b6d4">
+        <animate attributeName="cx" values="940;850;980;940" dur="14s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    <!-- Grid Overlay -->
+    <rect width="1200" height="140" fill="url(#f-grid)" mask="url(#f-grid-mask)" />
+
+    <!-- Symmetrical Circuit Trace Wings -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 0 70 H 128 L 154 50 H 214" stroke="#475569" stroke-width="1.2" stroke-opacity="0.45" />
+      <path d="M 0 70 H 128 L 154 50 H 214" stroke="#a78bfa" stroke-width="2" stroke-dasharray="34 220">
+        <animate attributeName="stroke-dashoffset" values="254;0" dur="4.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M 0 92 H 96 L 116 106 H 176" stroke="#475569" stroke-width="1" stroke-opacity="0.35" />
+
+      <path d="M 1200 70 H 1072 L 1046 50 H 986" stroke="#475569" stroke-width="1.2" stroke-opacity="0.45" />
+      <path d="M 1200 70 H 1072 L 1046 50 H 986" stroke="#22d3ee" stroke-width="2" stroke-dasharray="34 220">
+        <animate attributeName="stroke-dashoffset" values="254;0" dur="4.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M 1200 92 H 1104 L 1084 106 H 1024" stroke="#475569" stroke-width="1" stroke-opacity="0.35" />
+    </g>
+
+    <!-- Glowing Terminal Nodes -->
+    <g filter="url(#f-glow)">
+      <circle cx="214" cy="50" r="3.6" fill="#a78bfa">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="176" cy="106" r="2.8" fill="#60a5fa" opacity="0.8" />
+      <circle cx="986" cy="50" r="3.6" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1024" cy="106" r="2.8" fill="#60a5fa" opacity="0.8" />
+    </g>
+
+    <!-- Animated Top Edge Shimmer -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#f-accent)" opacity="0.45" />
+    <rect x="1200" y="0" width="380" height="4" fill="url(#f-shimmer)">
+      <animate attributeName="x" values="1200;-380" dur="4.6s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Centered Editorial Sign-off -->
+    <text x="600" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4" fill="url(#f-text)" text-anchor="middle">Let&#x27;s build something remarkable.</text>
+    <text x="600" y="102" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="600" letter-spacing="2.1" fill="#94a3b8" text-anchor="middle">OPEN SOURCE  ·  HACKATHONS  ·  RESEARCH  ·  INTERNSHIPS</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="138" rx="16" fill="none" stroke="url(#f-border)" stroke-width="1.4" />
+</svg>

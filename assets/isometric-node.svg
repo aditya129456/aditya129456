@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190" role="img" aria-label="Floating Isometric Developer Node">
+  <defs>
+    <linearGradient id="desk-deck-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111936" />
+      <stop offset="55%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+    <linearGradient id="desk-deck-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="desk-deck-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#083344" />
+    </linearGradient>
+    <linearGradient id="desk-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="desk-screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091024" />
+      <stop offset="100%" stop-color="#0f1d3a" />
+    </linearGradient>
+    <linearGradient id="desk-holo" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="desk-core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.42" />
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <filter id="desk-glow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Soft Ambient Glow Under Floating Rig -->
+  <ellipse cx="160" cy="148" rx="92" ry="26" fill="url(#desk-core-glow)">
+    <animate attributeName="rx" values="84;98;84" dur="5.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="5.2s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Outer Dashed Orbit Ring -->
+  <ellipse cx="160" cy="130" rx="122" ry="40" fill="none" stroke="url(#desk-rim)" stroke-width="1" stroke-dasharray="5 9" opacity="0.42">
+    <animate attributeName="stroke-dashoffset" values="0;56" dur="9s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Isometric Obsidian Hexagonal Platform -->
+  <g>
+    <!-- Bottom bevel / thickness -->
+    <polygon points="74,118 160,162 160,174 74,130" fill="url(#desk-deck-left)" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.55" />
+    <polygon points="246,118 160,162 160,174 246,130" fill="url(#desk-deck-right)" stroke="#22d3ee" stroke-width="1" stroke-opacity="0.55" />
+    <!-- Top face -->
+    <polygon points="160,74 246,118 160,162 74,118" fill="url(#desk-deck-top)" stroke="url(#desk-rim)" stroke-width="1.6" />
+    <!-- Inner inset grid lines -->
+    <polygon points="160,86 226,118 160,150 94,118" fill="none" stroke="#334155" stroke-width="0.9" stroke-opacity="0.7" />
+    <line x1="127" y1="102" x2="193" y2="134" stroke="#334155" stroke-width="0.7" stroke-opacity="0.5" />
+    <line x1="193" y1="102" x2="127" y2="134" stroke="#334155" stroke-width="0.7" stroke-opacity="0.5" />
+    <!-- Corner glow pins -->
+    <g filter="url(#desk-glow)">
+      <circle cx="160" cy="74" r="2.6" fill="#a78bfa" />
+      <circle cx="246" cy="118" r="2.6" fill="#22d3ee" />
+      <circle cx="160" cy="162" r="2.6" fill="#67e8f9" />
+      <circle cx="74" cy="118" r="2.6" fill="#818cf8" />
+    </g>
+  </g>
+
+  <!-- Floating Isometric Holo-Laptop / Terminal Workstation -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 -3; 0 4; 0 -3" dur="4.8s" repeatCount="indefinite" />
+
+    <!-- Keyboard Base -->
+    <polygon points="160,96 208,120 160,144 112,120" fill="#0f172a" stroke="#60a5fa" stroke-width="1.3" stroke-opacity="0.85" />
+    <polygon points="112,120 160,144 160,149 112,125" fill="#1e1b4b" stroke="#a78bfa" stroke-width="0.9" stroke-opacity="0.7" />
+    <polygon points="208,120 160,144 160,149 208,125" fill="#0c2640" stroke="#22d3ee" stroke-width="0.9" stroke-opacity="0.7" />
+
+    <!-- Subtle Backlit Keys Grid -->
+    <g stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4" stroke-linecap="round">
+      <line x1="142" y1="114" x2="152" y2="119" />
+      <line x1="156" y1="121" x2="166" y2="126" />
+      <line x1="170" y1="128" x2="180" y2="133" />
+      <line x1="134" y1="118" x2="144" y2="123" />
+      <line x1="148" y1="125" x2="158" y2="130" />
+      <line x1="162" y1="132" x2="172" y2="137" />
+      <line x1="150" y1="110" x2="160" y2="115" />
+      <line x1="164" y1="117" x2="174" y2="122" />
+      <line x1="178" y1="124" x2="188" y2="129" />
+    </g>
+
+    <!-- Hinged Isometric Display Screen (angled up-left) -->
+    <polygon points="114,56 164,31 206,52 156,77" fill="url(#desk-holo)" />
+    <polygon points="112,118 112,58 160,34 160,94" fill="url(#desk-screen)" stroke="url(#desk-rim)" stroke-width="1.6" />
+    <!-- Top Bezel Accent -->
+    <line x1="112" y1="58" x2="160" y2="34" stroke="#67e8f9" stroke-width="2" stroke-opacity="0.8" />
+
+    <!-- Animated Glowing Code Lines on Screen (skewed along screen plane) -->
+    <g stroke-linecap="round" stroke-width="2.4" filter="url(#desk-glow)">
+      <line x1="120" y1="68" x2="142" y2="57" stroke="#a78bfa">
+        <animate attributeName="opacity" values="0.9;0.45;0.9" dur="3.1s" repeatCount="indefinite" />
+      </line>
+      <line x1="120" y1="78" x2="151" y2="62.5" stroke="#22d3ee">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.7s" repeatCount="indefinite" />
+      </line>
+      <line x1="120" y1="88" x2="137" y2="79.5" stroke="#60a5fa" />
+      <line x1="120" y1="98" x2="148" y2="84" stroke="#a78bfa" stroke-opacity="0.85" />
+      <line x1="120" y1="107" x2="132" y2="101" stroke="#34d399" />
+      <!-- Blinking Cursor on Screen -->
+      <line x1="136" y1="99" x2="141" y2="96.5" stroke="#e0f2fe" stroke-width="3">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete" dur="1.05s" repeatCount="indefinite" />
+      </line>
+    </g>
+
+    <!-- Floating Mini Holo-Panel (right side) -->
+    <g transform="translate(174, 48)">
+      <rect x="0" y="0" width="46" height="32" rx="6" fill="#0b1120" fill-opacity="0.88" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.85" />
+      <circle cx="9" cy="8" r="2" fill="#34d399" />
+      <rect x="14" y="6.5" width="22" height="3" rx="1.5" fill="#93c5fd" fill-opacity="0.7" />
+      <!-- Mini sparkline bars -->
+      <rect x="8" y="21" width="5" height="6" rx="1.2" fill="#7c3aed">
+        <animate attributeName="height" values="6;11;6" dur="2.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="21;16;21" dur="2.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="16" y="16" width="5" height="11" rx="1.2" fill="#60a5fa">
+        <animate attributeName="height" values="11;6;11" dur="2.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="16;21;16" dur="2.6s" repeatCount="indefinite" />
+      </rect>
+      <rect x="24" y="14" width="5" height="13" rx="1.2" fill="#22d3ee">
+        <animate attributeName="height" values="13;8;13" dur="2.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="14;19;14" dur="2.1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="32" y="18" width="5" height="9" rx="1.2" fill="#a78bfa">
+        <animate attributeName="height" values="9;13;9" dur="2.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="18;14;18" dur="2.9s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Link Line from Laptop to Holo-Panel -->
+    <path d="M 160 66 Q 168 58 174 62" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="2.5 2.5" stroke-opacity="0.7" />
+  </g>
+
+  <!-- Orbiting Left & Right Satellite Nodes -->
+  <g filter="url(#desk-glow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 4; 0 -6; 0 4" dur="4.2s" repeatCount="indefinite" />
+      <polygon points="56,66 66,72 56,78 46,72" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1.3" />
+      <circle cx="56" cy="72" r="2.2" fill="#e9d5ff" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -5; 0 5; 0 -5" dur="4.9s" repeatCount="indefinite" />
+      <polygon points="264,86 273,92 264,98 255,92" fill="#083344" stroke="#22d3ee" stroke-width="1.3" />
+      <circle cx="264" cy="92" r="2.2" fill="#ecfeff" />
+    </g>
+  </g>
+
+  <!-- Tether Dashed Curves + Pulse Packets -->
+  <path d="M 66 74 Q 90 92 108 100" fill="none" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.55" />
+  <path d="M 255 92 Q 232 102 212 114" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.55" />
+  <circle r="2.3" fill="#c4b5fd" filter="url(#desk-glow)">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 66 74 Q 90 92 108 100" />
+    <animate attributeName="opacity" values="0;1;0" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.3" fill="#67e8f9" filter="url(#desk-glow)">
+    <animateMotion dur="3.1s" begin="1s" repeatCount="indefinite" path="M 255 92 Q 232 102 212 114" />
+    <animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="1s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Rising Ambient Spark Particles -->
+  <circle cx="100" cy="112" r="1.6" fill="#a78bfa">
+    <animate attributeName="cy" values="112;42" dur="4.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.9;0" dur="4.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="226" cy="114" r="1.5" fill="#22d3ee">
+    <animate attributeName="cy" values="114;40" dur="5.1s" begin="1.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.85;0" dur="5.1s" begin="1.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="164" cy="64" r="1.3" fill="#60a5fa">
+    <animate attributeName="cy" values="64;14" dur="3.8s" begin="0.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.85;0" dur="3.8s" begin="0.8s" repeatCount="indefinite" />
+  </circle>
+</svg>
