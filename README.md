@@ -55,54 +55,9 @@
   </picture>
 </p>
 
-#### 💻 Programming Languages
-
-<p>
-  <img src="./assets/icons/strips/languages.svg" height="48" alt="Programming Languages" />
-</p>
-
-#### 🌐 Frontend & Web Engineering
-
-<p>
-  <img src="./assets/icons/strips/frontend.svg" height="48" alt="Frontend & Web Engineering" />
-</p>
-
-#### ⚙️ Backend, APIs & Microservices
-
-<p>
-  <img src="./assets/icons/strips/backend.svg" height="48" alt="Backend & APIs" />
-</p>
-
-#### 📱 Native Android Development
-
-<p>
-  <img src="./assets/icons/strips/android.svg" height="48" alt="Kotlin & Android Studio" />
-  <img src="./assets/icons/jetpackcompose.svg" width="48" height="48" alt="Jetpack Compose" />
-  <img src="./assets/icons/coroutines.svg" width="48" height="48" alt="Coroutines & Flow" />
-</p>
-
-#### 🗄️ Databases & Vector Storage
-
-<p>
-  <img src="./assets/icons/strips/databases.svg" height="48" alt="Databases" />
-  <img src="./assets/icons/pgvector.svg" width="48" height="48" alt="pgvector" />
-  <img src="./assets/icons/faiss.svg" width="48" height="48" alt="FAISS" />
-</p>
-
-#### 🧠 Machine Learning, AI & High-Performance Computing
-
-<p>
-  <img src="./assets/icons/strips/ml.svg" height="48" alt="ML & AI" />
-  <img src="./assets/icons/huggingface.svg" width="48" height="48" alt="Hugging Face" />
-  <img src="./assets/icons/cuda.svg" width="48" height="48" alt="NVIDIA CUDA" />
-  <img src="./assets/icons/xgboost.svg" width="48" height="48" alt="XGBoost" />
-</p>
-
-#### 🛠️ Tooling, DevOps & Infrastructure
-
-<p>
-  <img src="./assets/icons/strips/tooling.svg" height="48" alt="Tooling & Infrastructure" />
-</p>
+<div align="center">
+  <img src="./assets/tech-arsenal.svg" width="100%" alt="Tech Arsenal - Languages &amp; Core, Frontend &amp; Web, Backend &amp; APIs, Databases &amp; Vector, Android, AI/ML &amp; CUDA, Tooling &amp; DevOps" />
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
