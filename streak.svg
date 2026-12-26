@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Contribution Streak for aditya129456">
+  <defs>
+    <clipPath id="sk-clip">
+      <rect x="1" y="1" width="1198" height="238" rx="16" />
+    </clipPath>
+    <linearGradient id="sk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1428" />
+    </linearGradient>
+    <linearGradient id="sk-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="sk-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="sk-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="38%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="70%" stop-color="#e0f2fe" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sk-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="sk-blur" filterUnits="userSpaceOnUse" x="-260" y="-220" width="1720" height="680">
+      <feGaussianBlur stdDeviation="44" />
+    </filter>
+    <filter id="sk-glow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="sk-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.7" stroke-opacity="0.34" />
+      <circle cx="0" cy="0" r="1.05" fill="#64748b" fill-opacity="0.4" />
+    </pattern>
+    <radialGradient id="sk-grid-fade" cx="72%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </radialGradient>
+    <mask id="sk-grid-mask">
+      <rect width="1200" height="240" fill="url(#sk-grid-fade)" />
+    </mask>
+    <linearGradient id="sk-vdiv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0" />
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sk-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="55%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#sk-clip)">
+    <rect width="1200" height="240" fill="url(#sk-bg)" />
+    <g filter="url(#sk-blur)" opacity="0.5">
+      <ellipse cx="220" cy="48" rx="220" ry="95" fill="#7c3aed">
+        <animate attributeName="cx" values="220;290;190;220" dur="15s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="600" cy="210" rx="240" ry="90" fill="#2563eb" opacity="0.65" />
+      <ellipse cx="990" cy="56" rx="220" ry="95" fill="#06b6d4">
+        <animate attributeName="cx" values="990;920;1020;990" dur="13s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+    <rect width="1200" height="240" fill="url(#sk-grid)" mask="url(#sk-grid-mask)" />
+    <rect width="1200" height="74" fill="url(#sk-sheen)" />
+
+    <!-- Subtle Flanking Circuit Traces -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+      <path d="M 0 120 H 32 L 46 104 V 52" stroke="#7c3aed" stroke-width="1.2" />
+      <path d="M 1200 120 H 1168 L 1154 104 V 184" stroke="#22d3ee" stroke-width="1.2" />
+    </g>
+
+    <!-- Synced Timestamp Badge -->
+    <rect x="976" y="16" width="198" height="28" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="0.9" />
+    <circle cx="996" cy="30" r="3.8" fill="#34d399" filter="url(#sk-glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="1084" y="34.5" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600" letter-spacing="0.5" fill="#94a3b8" text-anchor="middle">SYNC 2026-12-26</text>
+
+    <!-- Column 1: Total Contributions + 14-Week Activity Sparkline -->
+    <g>
+      <text x="210" y="82" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" text-anchor="middle">239</text>
+      <text x="210" y="114" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="700" letter-spacing="1.2" fill="#93c5fd" text-anchor="middle">TOTAL CONTRIBUTIONS</text>
+      <text x="210" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Jan 28, 2025 – Present</text>
+      <g>
+      <rect x="100.0" y="190.5" width="12" height="3.5" rx="2.8" fill="#1e293b" opacity="0.92" />
+      <rect x="116.0" y="180.7" width="12" height="13.3" rx="2.8" fill="#2563eb" opacity="0.92" />
+      <rect x="132.0" y="190.5" width="12" height="3.5" rx="2.8" fill="#1e293b" opacity="0.92" />
+      <rect x="148.0" y="189.5" width="12" height="4.5" rx="2.8" fill="#3730a3" opacity="0.92" />
+      <rect x="164.0" y="178.6" width="12" height="15.4" rx="2.8" fill="#2563eb" opacity="0.92" />
+      <rect x="180.0" y="188.4" width="12" height="5.6" rx="2.8" fill="#3730a3" opacity="0.92" />
+      <rect x="196.0" y="190.5" width="12" height="3.5" rx="2.8" fill="#1e293b" opacity="0.92" />
+      <rect x="212.0" y="166.0" width="12" height="28.0" rx="2.8" fill="#22d3ee" opacity="0.92" />
+      <rect x="228.0" y="184.2" width="12" height="9.8" rx="2.8" fill="#2563eb" opacity="0.92" />
+      <rect x="244.0" y="189.5" width="12" height="4.5" rx="2.8" fill="#3730a3" opacity="0.92" />
+      <rect x="260.0" y="190.5" width="12" height="3.5" rx="2.8" fill="#1e293b" opacity="0.92" />
+      <rect x="276.0" y="189.5" width="12" height="4.5" rx="2.8" fill="#3730a3" opacity="0.92" />
+      <rect x="292.0" y="177.9" width="12" height="16.1" rx="2.8" fill="#2563eb" opacity="0.92" />
+      <rect x="308.0" y="176.5" width="12" height="17.5" rx="2.8" fill="#2563eb" opacity="0.92" />
+      </g>
+      <text x="210" y="216" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="1.1" fill="#64748b" text-anchor="middle">14-WEEK PULSE</text>
+    </g>
+
+    <!-- Divider 1 -->
+    <line x1="400" y1="34" x2="400" y2="208" stroke="url(#sk-vdiv)" stroke-width="1.2" />
+
+    <!-- Column 2: Current Streak Gauge (Centerpiece) -->
+    <g transform="translate(600, 0)">
+      <g transform="translate(0, 92)">
+        <circle cx="0" cy="0" r="65" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 7" opacity="0.58">
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="34s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="0" cy="0" r="52" fill="#0f172a" fill-opacity="0.6" stroke="#1e293b" stroke-width="7.5" />
+        <circle cx="0" cy="0" r="52" fill="none" stroke="url(#sk-ring)" stroke-width="7.5" stroke-linecap="round"
+          stroke-dasharray="108.91 326.73" transform="rotate(-90)" filter="url(#sk-glow)" />
+        <!-- Clean Flame / Spark Emblem Masked on Top of Ring -->
+        <circle cx="0" cy="-52" r="13" fill="#0b1120" stroke="#334155" stroke-width="1" />
+        <path d="M 0 -61 C 2.7 -56.8 6.2 -54 6.2 -50.2 A 6.2 6.2 0 0 1 -6.2 -50.2 C -6.2 -53.2 -3.9 -55.4 -2.5 -56.8 C -2.5 -54.7 -1.1 -54.2 -0.7 -55.9 C -0.35 -57.6 0 -59.5 0 -61 Z" fill="#a78bfa" filter="url(#sk-glow)" />
+        <text x="0" y="16" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="48" font-weight="800" fill="#22d3ee" text-anchor="middle">1</text>
+      </g>
+      <text x="0" y="182" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="700" letter-spacing="1.4" fill="#a78bfa" text-anchor="middle">CURRENT STREAK</text>
+      <text x="0" y="208" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="middle">Dec 26, 2026</text>
+    </g>
+
+    <!-- Divider 2 -->
+    <line x1="800" y1="34" x2="800" y2="208" stroke="url(#sk-vdiv)" stroke-width="1.2" />
+
+    <!-- Column 3: Longest Streak -->
+    <g>
+      <text x="990" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" text-anchor="middle">3</text>
+      <text x="990" y="124" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="700" letter-spacing="1.2" fill="#93c5fd" text-anchor="middle">LONGEST STREAK</text>
+      <text x="990" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Oct 1 – Oct 3, 2026</text>
+      <rect x="890" y="172" width="200" height="32" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="0.9" />
+      <text x="990" y="193" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="600" letter-spacing="0.5" fill="#67e8f9" text-anchor="middle">34 ACTIVE DAYS</text>
+    </g>
+
+    <!-- Bottom Animated Shimmer Bar -->
+    <rect x="0" y="236" width="1200" height="4" fill="#1e293b" />
+    <rect x="0" y="236" width="1200" height="4" fill="url(#sk-accent)" opacity="0.52" />
+    <rect x="-380" y="236" width="380" height="4" fill="url(#sk-shimmer)">
+      <animate attributeName="x" values="-380;1200" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="none" stroke="url(#sk-border)" stroke-width="1.4" />
+</svg>

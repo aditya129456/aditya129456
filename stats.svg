@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 286" width="590" height="286" role="img" aria-label="GitHub Stats for aditya129456">
+  <defs>
+    <clipPath id="st-clip">
+      <rect x="1" y="1" width="588" height="284" rx="16" />
+    </clipPath>
+    <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1428" />
+    </linearGradient>
+    <linearGradient id="st-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="st-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="st-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="38%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="70%" stop-color="#e0f2fe" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="st-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="st-blur" filterUnits="userSpaceOnUse" x="-260" y="-220" width="1110" height="726">
+      <feGaussianBlur stdDeviation="44" />
+    </filter>
+    <filter id="st-glow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="st-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.7" stroke-opacity="0.34" />
+      <circle cx="0" cy="0" r="1.05" fill="#64748b" fill-opacity="0.4" />
+    </pattern>
+    <radialGradient id="st-grid-fade" cx="72%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </radialGradient>
+    <mask id="st-grid-mask">
+      <rect width="590" height="286" fill="url(#st-grid-fade)" />
+    </mask>
+    <linearGradient id="st-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="st-vdiv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0" />
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#st-clip)">
+    <rect width="590" height="286" fill="url(#st-bg)" />
+    <g filter="url(#st-blur)" opacity="0.52">
+      <ellipse cx="95" cy="24" rx="150" ry="75" fill="#7c3aed">
+        <animate attributeName="cx" values="95;140;80;95" dur="14s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="500" cy="225" rx="160" ry="95" fill="#06b6d4" opacity="0.72">
+        <animate attributeName="cy" values="225;195;240;225" dur="12s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+    <rect width="590" height="286" fill="url(#st-grid)" mask="url(#st-grid-mask)" />
+    <rect width="590" height="74" fill="url(#st-sheen)" />
+
+    <!-- Header -->
+    <circle cx="30" cy="34" r="4.4" fill="#22d3ee" filter="url(#st-glow)">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="45" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="19" font-weight="800" letter-spacing="0.9" fill="#f8fafc">GITHUB STATS</text>
+    <rect x="410" y="20" width="156" height="28" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#334155" stroke-width="0.9" />
+    <text x="488" y="38.5" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="600" letter-spacing="0.4" fill="#93c5fd" text-anchor="middle">@aditya129456</text>
+    <line x1="24" y1="58" x2="566" y2="58" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Stat Rows -->
+    <g transform="translate(24, 92)">
+      <svg x="0" y="-13" width="19" height="19" viewBox="0 0 16 16">
+        <path d="M8 1.4l1.95 3.95 4.35.63-3.15 3.07.74 4.33L8 11.34l-3.89 2.04.74-4.33L1.7 5.98l4.35-.63L8 1.4z" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <text x="30" y="2" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="500" fill="#cbd5e1">Total Stars</text>
+      <text x="326" y="2" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="18.5" font-weight="700" fill="#f8fafc" text-anchor="end">0</text>
+    </g>
+    <line x1="24" y1="107" x2="352" y2="107" stroke="#1e293b" stroke-width="1" />
+    <g transform="translate(24, 130)">
+      <svg x="0" y="-13" width="19" height="19" viewBox="0 0 16 16">
+        <path d="M10.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM1 8h2.5M12.5 8H15" fill="#22d3ee" fill-opacity="0.2" stroke="#22d3ee" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <text x="30" y="2" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="500" fill="#cbd5e1">Total Commits</text>
+      <text x="326" y="2" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="18.5" font-weight="700" fill="#f8fafc" text-anchor="end">229</text>
+    </g>
+    <line x1="24" y1="145" x2="352" y2="145" stroke="#1e293b" stroke-width="1" />
+    <g transform="translate(24, 168)">
+      <svg x="0" y="-13" width="19" height="19" viewBox="0 0 16 16">
+        <path d="M4 3.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM4 6.5v6M4 11a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM12 11a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM9.5 4.5H11a1 1 0 0 1 1 1V11" fill="#60a5fa" fill-opacity="0.2" stroke="#60a5fa" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <text x="30" y="2" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="500" fill="#cbd5e1">Pull Requests</text>
+      <text x="326" y="2" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="18.5" font-weight="700" fill="#f8fafc" text-anchor="end">0</text>
+    </g>
+    <line x1="24" y1="183" x2="352" y2="183" stroke="#1e293b" stroke-width="1" />
+    <g transform="translate(24, 206)">
+      <svg x="0" y="-13" width="19" height="19" viewBox="0 0 16 16">
+        <path d="M8 1.8a6.2 6.2 0 1 0 0 12.4A6.2 6.2 0 0 0 8 1.8zm0 3.2v3.6m0 2.3v.1" fill="#818cf8" fill-opacity="0.2" stroke="#818cf8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <text x="30" y="2" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="500" fill="#cbd5e1">Issues</text>
+      <text x="326" y="2" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="18.5" font-weight="700" fill="#f8fafc" text-anchor="end">1</text>
+    </g>
+    <line x1="24" y1="221" x2="352" y2="221" stroke="#1e293b" stroke-width="1" />
+    <g transform="translate(24, 244)">
+      <svg x="0" y="-13" width="19" height="19" viewBox="0 0 16 16">
+        <path d="M2.5 3.5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1zm0 3h11M5.5 9.5h2" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <text x="30" y="2" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="500" fill="#cbd5e1">Contributed To</text>
+      <text x="326" y="2" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace" font-size="18.5" font-weight="700" fill="#f8fafc" text-anchor="end">3</text>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="372" y1="74" x2="372" y2="256" stroke="url(#st-vdiv)" stroke-width="1.2" />
+
+    <!-- Right Days-on-GitHub Ring -->
+    <g transform="translate(481, 140)">
+      <circle cx="0" cy="0" r="64" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 6" opacity="0.6">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="38s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="50" fill="#0f172a" fill-opacity="0.55" stroke="#1e293b" stroke-width="8" />
+      <circle cx="0" cy="0" r="50" fill="none" stroke="url(#st-ring)" stroke-width="8" stroke-linecap="round"
+        stroke-dasharray="285.76 314.16" transform="rotate(-90)" filter="url(#st-glow)" />
+      <text x="0" y="6" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="36" font-weight="800" fill="#e0f2fe" text-anchor="middle">697</text>
+      <text x="0" y="25" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#93c5fd" text-anchor="middle">DAYS</text>
+    </g>
+
+    <text x="481" y="223" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#a78bfa" text-anchor="middle">ON GITHUB</text>
+
+    <!-- Bottom Account Meta Pill -->
+    <rect x="387" y="236" width="188" height="28" rx="7" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="0.9" />
+    <text x="481" y="254.5" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="0.4" fill="#94a3b8" text-anchor="middle">8 REPOS · SINCE 2025</text>
+
+    <!-- Bottom Animated Shimmer Bar -->
+    <rect x="0" y="282" width="590" height="4" fill="#1e293b" />
+    <rect x="0" y="282" width="590" height="4" fill="url(#st-accent)" opacity="0.5" />
+    <rect x="-240" y="282" width="240" height="4" fill="url(#st-shimmer)">
+      <animate attributeName="x" values="-240;590" dur="4.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="1" y="1" width="588" height="284" rx="16" fill="none" stroke="url(#st-border)" stroke-width="1.4" />
+</svg>

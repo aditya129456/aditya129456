@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212" role="img" aria-label="Programming Joke: What do you call a developer who doesn&#x27;t comment code?">
+  <defs>
+    <clipPath id="jk-clip">
+      <rect x="1" y="1" width="1198" height="210" rx="16" />
+    </clipPath>
+    <linearGradient id="jk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0d1428" />
+    </linearGradient>
+    <linearGradient id="jk-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="jk-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="jk-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="38%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="70%" stop-color="#e0f2fe" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="jk-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="jk-blur" filterUnits="userSpaceOnUse" x="-260" y="-220" width="1720" height="652">
+      <feGaussianBlur stdDeviation="44" />
+    </filter>
+    <filter id="jk-glow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="jk-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.7" stroke-opacity="0.34" />
+      <circle cx="0" cy="0" r="1.05" fill="#64748b" fill-opacity="0.4" />
+    </pattern>
+    <radialGradient id="jk-grid-fade" cx="72%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </radialGradient>
+    <mask id="jk-grid-mask">
+      <rect width="1200" height="212" fill="url(#jk-grid-fade)" />
+    </mask>
+    <linearGradient id="jk-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#jk-clip)">
+    <rect width="1200" height="212" fill="url(#jk-bg)" />
+    <g filter="url(#jk-blur)" opacity="0.48">
+      <ellipse cx="180" cy="212" rx="220" ry="74" fill="#7c3aed">
+        <animate attributeName="cx" values="180;250;150;180" dur="14s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="640" cy="20" rx="220" ry="66" fill="#2563eb" opacity="0.62" />
+      <ellipse cx="1020" cy="192" rx="210" ry="76" fill="#06b6d4">
+        <animate attributeName="cx" values="1020;960;1060;1020" dur="13s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+    <rect width="1200" height="212" fill="url(#jk-grid)" mask="url(#jk-grid-mask)" />
+    <rect width="1200" height="68" fill="url(#jk-sheen)" />
+
+    <!-- Subtle Right Circuit Accent -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.42">
+      <path d="M 1200 106 H 1166 L 1148 124 V 198" stroke="#22d3ee" stroke-width="1.2" />
+      <circle cx="1166" cy="106" r="2.8" fill="#22d3ee" filter="url(#jk-glow)" />
+    </g>
+
+    <!-- Header -->
+    <circle cx="34" cy="34" r="4.4" fill="#a78bfa" filter="url(#jk-glow)">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="50" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="18.5" font-weight="800" letter-spacing="1.0" fill="url(#jk-title)">DEV BYTE // RANDOM JOKE</text>
+    <rect x="996" y="20" width="176" height="28" rx="14" fill="#0f172a" fill-opacity="0.74" stroke="#334155" stroke-width="0.9" />
+    <text x="1084" y="38.5" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600" letter-spacing="0.5" fill="#93c5fd" text-anchor="middle">JOKEAPI · 12H</text>
+    <line x1="28" y1="60" x2="1172" y2="60" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Joke Body -->
+    <g>
+      <text x="34" y="104" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="700" fill="#22d3ee">&gt;</text>
+      <text x="64" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="23" font-weight="600" fill="#e0f2fe">What do you call a developer who doesn&#x27;t comment code?</text>
+      <text x="34" y="152" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, monospace" font-size="21" font-weight="700" fill="#a78bfa">↳</text>
+      <text x="64" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="500" fill="#c4b5fd">A developer.</text>
+    </g>
+
+    <!-- Bottom Animated Shimmer Bar -->
+    <rect x="0" y="208" width="1200" height="4" fill="#1e293b" />
+    <rect x="0" y="208" width="1200" height="4" fill="url(#jk-accent)" opacity="0.5" />
+    <rect x="1200" y="208" width="360" height="4" fill="url(#jk-shimmer)">
+      <animate attributeName="x" values="1200;-360" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="210" rx="16" fill="none" stroke="url(#jk-border)" stroke-width="1.4" />
+</svg>
