@@ -56,28 +56,24 @@
 </p>
 
 #### 💻 Programming Languages
-> Core languages for competitive programming, low-level systems, algorithmic problem solving, and application development.
 
 <p>
   <img src="./assets/icons/strips/languages.svg" height="48" alt="Programming Languages" />
 </p>
 
 #### 🌐 Frontend & Web Engineering
-> Modern responsive web applications, server-rendered UIs, and dynamic client experiences.
 
 <p>
   <img src="./assets/icons/strips/frontend.svg" height="48" alt="Frontend & Web Engineering" />
 </p>
 
 #### ⚙️ Backend, APIs & Microservices
-> Asynchronous, high-throughput backend services and clean RESTful API design.
 
 <p>
   <img src="./assets/icons/strips/backend.svg" height="48" alt="Backend & APIs" />
 </p>
 
 #### 📱 Native Android Development
-> Modern declarative mobile engineering with clean architecture and reactive streams.
 
 <p>
   <img src="./assets/icons/strips/android.svg" height="48" alt="Kotlin & Android Studio" />
@@ -86,7 +82,6 @@
 </p>
 
 #### 🗄️ Databases & Vector Storage
-> Relational, NoSQL, in-memory caching, and similarity search for AI embeddings.
 
 <p>
   <img src="./assets/icons/strips/databases.svg" height="48" alt="Databases" />
@@ -95,7 +90,6 @@
 </p>
 
 #### 🧠 Machine Learning, AI & High-Performance Computing
-> Deep learning modeling, pretrained transformers, tabular models, and GPU acceleration.
 
 <p>
   <img src="./assets/icons/strips/ml.svg" height="48" alt="ML & AI" />
@@ -105,7 +99,6 @@
 </p>
 
 #### 🛠️ Tooling, DevOps & Infrastructure
-> Reproducible environments, automation, version control, and Linux systems.
 
 <p>
   <img src="./assets/icons/strips/tooling.svg" height="48" alt="Tooling & Infrastructure" />
