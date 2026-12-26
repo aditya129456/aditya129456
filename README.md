@@ -56,7 +56,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/tech-arsenal.svg?v=2" width="100%" alt="Tech Arsenal - Languages &amp; Core, Frontend &amp; Web, Backend &amp; APIs, Databases &amp; Vector, Android, AI/ML &amp; CUDA, Tooling &amp; DevOps" />
+  <img src="./assets/tech-arsenal.svg?v=3" width="100%" alt="Tech Arsenal - Languages &amp; Core, Databases &amp; Vector, Frontend &amp; Web, AI/ML &amp; CUDA, Tooling &amp; DevOps, Backend &amp; APIs, Android Engineering" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
